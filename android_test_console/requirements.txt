@@ -1,0 +1,10 @@
+# =====================================================
+# Android UI 自动化测试控制台 - 依赖清单
+# Python >= 3.10
+# 安装: pip install -r requirements.txt
+# =====================================================
+
+PySide6>=6.6.1        # Qt for Python：GUI 框架（QThread / Signal-Slot / QSS）
+uiautomator2>=3.2.0   # 设备自动化引擎：控件级查找 / 触控 / 截图（首次连接自动部署 u2 server）
+adbutils>=2.5.1       # ADB 协议纯 Python 实现：设备枚举 / shell / 无线连接
+Pillow>=10.0.0        # uiautomator2 截图返回 PIL.Image，用于保存验证截图
